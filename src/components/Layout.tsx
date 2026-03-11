@@ -1,4 +1,4 @@
-import { ReactNode } from 'react';
+import type { ReactNode } from 'react';
 import { motion } from 'framer-motion';
 import { Layers } from 'lucide-react';
 
@@ -18,7 +18,7 @@ export const Layout = ({ children }: LayoutProps) => {
       {/* Navigation */}
       <nav className="fixed top-0 w-full z-50 glass border-b-0 border-white/5 py-4 px-6 md:px-12 transition-all duration-300">
         <div className="max-w-7xl mx-auto flex justify-between items-center">
-          <motion.div 
+          <motion.div
             initial={{ opacity: 0, x: -20 }}
             animate={{ opacity: 1, x: 0 }}
             className="flex items-center gap-2"
@@ -30,8 +30,8 @@ export const Layout = ({ children }: LayoutProps) => {
               Sovereign<span className="text-brand-400">OS</span>
             </span>
           </motion.div>
-          
-          <motion.div 
+
+          <motion.div
             initial={{ opacity: 0, x: 20 }}
             animate={{ opacity: 1, x: 0 }}
             className="hidden md:flex gap-8 text-sm font-medium text-gray-300"
